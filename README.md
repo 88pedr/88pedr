@@ -40,9 +40,9 @@ Hi, I'm Pedro Henrique. I'm an Information Systems undergraduate at IFBA (Campus
 
 ### Featured Projects
 
-* **[projeto_planilha](https://github.com/88pedr/projeto_planilha)** — Containerized web application and financial analytics dashboard built with Python, Streamlit, Pandas, SQLAlchemy, and MySQL 8, featuring user authentication with `bcrypt`.
-* **[automation_for_windows](https://github.com/88pedr/automation_for_windows)** — Automated Windows deployment workflows using customized Unattend XML response files and Python scripts.
-* **[AWS_Developer](https://github.com/88pedr/AWS_Developer)** — Hands-on studies and infrastructure labs focused on core AWS services and cloud fundamentals.
+- **[projeto_planilha](https://github.com/88pedr/projeto_planilha)** — Containerized web application and financial analytics dashboard built with Python, Streamlit, Pandas, SQLAlchemy, and MySQL 8, featuring user authentication with `bcrypt`.
+- **[automation_for_windows](https://github.com/88pedr/automation_for_windows)** — Automated Windows deployment workflows using customized Unattend XML response files and Python scripts.
+- **[port_peixoto](https://github.com/88pedr/port_peixoto)** — Modular personal portfolio web application powered by a Python backend integrated with the GitHub API, HTML, CSS, JavaScript, and Docker, deployed on AWS EC2.
 
 ---
 
